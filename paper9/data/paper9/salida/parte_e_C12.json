@@ -1,0 +1,3685 @@
+[
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30201_d40",
+  "turno": 22,
+  "criatura": "A2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 101,
+    "lineas_taller": 101,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 23,
+    "lineas_taller": 23,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_bosque",
+  "elegida_en_el_taller": "mirar_bosque",
+  "bestia_que_ve": {
+   "pos": [
+    25,
+    19
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   25,
+   19
+  ],
+  "pos": [
+   20,
+   22
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.0,
+  "motivo": 0.787355,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     6,
+     23
+    ],
+    "pos": [
+     21,
+     22
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     14,
+     23
+    ],
+    "pos": [
+     21,
+     22
+    ],
+    "nu": 0.0
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bosque",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_bosque",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_pareja",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 1.958506826,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 15,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bosque",
+  "quedarse_d": 1.970823545,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.46,
+    "otra": 0.255,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.205
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.14178,
+    "otra": 0.14021,
+    "a_favor": [
+     -0.00125,
+     -0.00016,
+     -0.00016
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.73451,
+    "otra": 0.73507,
+    "a_favor": [
+     -0.00056,
+     -0.0,
+     -0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.171,
+    "otra": 0.1705,
+    "a_favor": [
+     -0.0004,
+     -5e-05,
+     -5e-05
+    ]
+   },
+   {
+    "fila": "R-CARENCIA",
+    "ganadora": 0.35514,
+    "otra": 0.35499,
+    "a_favor": [
+     -2e-05,
+     -0.0001,
+     -2e-05
+    ]
+   },
+   {
+    "fila": "V-RECURSOS",
+    "ganadora": 1.44126,
+    "otra": 1.44135,
+    "a_favor": [
+     -0.0,
+     -9e-05,
+     -0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.734508,
+    "nF": 0.352685,
+    "pR": 1.441256,
+    "nR": 0.532863,
+    "pS": 0.8,
+    "nS": 0.200324
+   },
+   "segunda": {
+    "pF": 0.734508,
+    "nF": 0.352685,
+    "pR": 1.441256,
+    "nR": 0.532863,
+    "pS": 0.8,
+    "nS": 0.200324
+   }
+  }
+ },
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30202_d40",
+  "turno": 8826,
+  "criatura": "B1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 54132,
+    "lineas_taller": 54132,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 8827,
+    "lineas_taller": 8827,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    25,
+    31
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   25,
+   31
+  ],
+  "pos": [
+   22,
+   26
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.0,
+  "motivo": 0.644791,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     23,
+     43
+    ],
+    "pos": [
+     23,
+     30
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     23,
+     40
+    ],
+    "pos": [
+     23,
+     30
+    ],
+    "nu": 0.0
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bosque",
+    "d": 1.98951856,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_bosque",
+    "d": 1.98951856,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 1.98951856,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 2.070700844,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "empujar",
+    "d": 2.10958913,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 2.112042683,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 12,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bosque",
+  "quedarse_d": 2.070700844,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.11576,
+    "otra": 0.0,
+    "a_favor": [
+     0.11576,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.11576,
+    "otra": 0.23153,
+    "a_favor": [
+     0.11576,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.12485,
+    "otra": 0.17025,
+    "a_favor": [
+     -0.0,
+     -0.0,
+     -0.0454
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.0285,
+    "otra": 0.011,
+    "a_favor": [
+     -0.014,
+     -0.00175,
+     -0.00175
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.0045,
+    "otra": 0.022,
+    "a_favor": [
+     -0.014,
+     -0.00175,
+     -0.00175
+    ]
+   },
+   {
+    "fila": "V-RADAR-RECURSOS",
+    "ganadora": 0.567,
+    "otra": 0.5843,
+    "a_favor": [
+     -0.0,
+     -0.0173,
+     -0.0
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.01706,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.01706,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.01706,
+    "otra": 0.03411,
+    "a_favor": [
+     0.0,
+     0.01706,
+     0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.975164,
+    "nF": 0.411508,
+    "pR": 1.739017,
+    "nR": 0.632418,
+    "pS": 0.761101,
+    "nS": 0.229942
+   },
+   "segunda": {
+    "pF": 0.975164,
+    "nF": 0.411508,
+    "pR": 1.739017,
+    "nR": 0.632418,
+    "pS": 0.761101,
+    "nS": 0.229942
+   }
+  }
+ },
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30204_d40",
+  "turno": 15,
+  "criatura": "A2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 63,
+    "lineas_taller": 63,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 16,
+    "lineas_taller": 16,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_bosque",
+  "elegida_en_el_taller": "mirar_bosque",
+  "bestia_que_ve": {
+   "pos": [
+    17,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   17,
+   24
+  ],
+  "pos": [
+   20,
+   22
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.231405,
+  "motivo": 0.528019,
+  "peso_de_todas": 0.024437,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     6,
+     23
+    ],
+    "pos": [
+     17,
+     23
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     14,
+     23
+    ],
+    "pos": [
+     17,
+     23
+    ],
+    "nu": 0.23140495867768596
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bosque",
+    "d": 2.89916104,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_bosque",
+    "d": 2.89916104,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 2.89916104,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 2.957746193,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "dejar",
+    "d": 2.962924251,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 2.99955216,
+    "R-SABER-PESO": 0.024437,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 11,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bosque",
+  "quedarse_d": 2.957746193,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.375,
+    "otra": 0.0,
+    "a_favor": [
+     -0.3,
+     -0.0375,
+     -0.0375
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.0,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.62143,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.27273,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.0,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.0,
+    "otra": 0.085,
+    "a_favor": [
+     -0.0,
+     -0.0,
+     -0.085
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.0555,
+    "otra": 0.0375,
+    "a_favor": [
+     -0.0144,
+     -0.0018,
+     -0.0018
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.06,
+    "otra": 0.042,
+    "a_favor": [
+     -0.0144,
+     -0.0018,
+     -0.0018
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.208237,
+    "nF": 0.981534,
+    "pR": 1.421682,
+    "nR": 0.792944,
+    "pS": 0.353636,
+    "nS": 0.431759
+   },
+   "segunda": {
+    "pF": 1.208237,
+    "nF": 0.981534,
+    "pR": 1.421682,
+    "nR": 0.792944,
+    "pS": 0.353636,
+    "nS": 0.431759
+   }
+  }
+ },
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30205_d40",
+  "turno": 2427,
+  "criatura": "A1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 14797,
+    "lineas_taller": 14797,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 2428,
+    "lineas_taller": 2428,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    24,
+    31
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   24,
+   31
+  ],
+  "pos": [
+   24,
+   26
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.198347,
+  "motivo": 1.0,
+  "peso_de_todas": 0.039669,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     23,
+     43
+    ],
+    "pos": [
+     23,
+     27
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     31,
+     29
+    ],
+    "pos": [
+     31,
+     29
+    ],
+    "nu": 0.19834710743801653
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "mirar_salvaje",
+    "d": 3.312452396,
+    "R-SABER-PESO": 0.039669,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 3.361865337,
+    "R-SABER-PESO": 0.039669,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 3.368816695,
+    "R-SABER-PESO": 0.039669,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_bosque",
+    "d": 3.610873962,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.039669,
+    "G-SABER-PLACER": 0.079339
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 3.635812246,
+    "R-SABER-PESO": 0.039669,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_casa",
+    "d": 3.635870128,
+    "R-SABER-PESO": 0.039669,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 16,
+  "margen_a_la_segunda": 0.049413,
+  "segunda": "ir_matorral",
+  "quedarse_d": 3.368816695,
+  "contra_la_segunda": [
+   {
+    "fila": "V-VINCULO",
+    "ganadora": 0.62213,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.62213
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.17787,
+    "otra": 0.31953,
+    "a_favor": [
+     -0.0,
+     -0.0,
+     -0.14166
+    ]
+   },
+   {
+    "fila": "S-COMPANIA",
+    "ganadora": 0.0,
+    "otra": 0.10339,
+    "a_favor": [
+     0.01034,
+     0.01034,
+     0.08271
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.07374,
+    "otra": 0.13053,
+    "a_favor": [
+     0.04544,
+     0.00568,
+     0.00568
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.11436,
+    "otra": 0.14205,
+    "a_favor": [
+     0.02215,
+     0.00277,
+     0.00277
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.11291,
+    "otra": 0.08523,
+    "a_favor": [
+     0.02215,
+     0.00277,
+     0.00277
+    ]
+   },
+   {
+    "fila": "R-CARENCIA",
+    "ganadora": 1.0,
+    "otra": 0.97247,
+    "a_favor": [
+     -0.00413,
+     -0.01927,
+     -0.00413
+    ]
+   },
+   {
+    "fila": "G-R-CARENCIA",
+    "ganadora": 0.00081,
+    "otra": 0.02753,
+    "a_favor": [
+     -0.00401,
+     -0.0187,
+     -0.00401
+    ]
+   }
+  ],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.11436,
+    "otra": 0.22727,
+    "a_favor": [
+     0.09033,
+     0.01129,
+     0.01129
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.11291,
+    "otra": 0.0,
+    "a_favor": [
+     0.09033,
+     0.01129,
+     0.01129
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.07374,
+    "otra": 0.065,
+    "a_favor": [
+     -0.00699,
+     -0.00087,
+     -0.00087
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01326,
+    "otra": 0.022,
+    "a_favor": [
+     -0.00699,
+     -0.00087,
+     -0.00087
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.79985,
+    "otra": 0.80223,
+    "a_favor": [
+     -0.00239,
+     -0.0,
+     -0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.952958,
+    "nF": 0.335641,
+    "pR": 0.299953,
+    "nR": 0.859536,
+    "pS": 0.818308,
+    "nS": 0.270553
+   },
+   "segunda": {
+    "pF": 0.903286,
+    "nF": 0.409432,
+    "pR": 0.335061,
+    "nR": 0.859053,
+    "pS": 0.337753,
+    "nS": 0.357584
+   }
+  }
+ },
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30207_d40",
+  "turno": 8465,
+  "criatura": "D1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 47270,
+    "lineas_taller": 47270,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 8466,
+    "lineas_taller": 8466,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    17,
+    33
+   ],
+   "lleva": [],
+   "id": "bestia2"
+  },
+  "bestia_donde_la_cree": [
+   17,
+   33
+  ],
+  "pos": [
+   19,
+   29
+  ],
+  "amenaza": [
+   0.25,
+   {
+    "bestia": 0.25,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.264463,
+  "motivo": 0.779636,
+  "peso_de_todas": 0.030928,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     43,
+     30
+    ],
+    "pos": [
+     20,
+     30
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     31,
+     23
+    ],
+    "pos": [
+     31,
+     23
+    ],
+    "nu": 0.2644628099173554
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "mirar_salvaje",
+    "d": 1.603769272,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_pareja",
+    "d": 1.682593984,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_casa",
+    "d": 1.690647743,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 1.841783454,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 1.846023727,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_vecina",
+    "d": 1.872166053,
+    "R-SABER-PESO": 0.030928,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 19,
+  "margen_a_la_segunda": 0.078825,
+  "segunda": "ir_pareja",
+  "quedarse_d": 1.841783454,
+  "contra_la_segunda": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.11474,
+    "otra": 0.22948,
+    "a_favor": [
+     0.09179,
+     0.01147,
+     0.01147
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.11474,
+    "otra": 0.0,
+    "a_favor": [
+     0.09179,
+     0.01147,
+     0.01147
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.168,
+    "otra": 0.17151,
+    "a_favor": [
+     0.0028,
+     0.00035,
+     0.00035
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01499,
+    "otra": 0.01149,
+    "a_favor": [
+     0.0028,
+     0.00035,
+     0.00035
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.76726,
+    "otra": 0.76617,
+    "a_favor": [
+     0.00109,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.02494,
+    "otra": 0.02544,
+    "a_favor": [
+     0.0004,
+     5e-05,
+     5e-05
+    ]
+   },
+   {
+    "fila": "R-CARENCIA",
+    "ganadora": 0.17405,
+    "otra": 0.17426,
+    "a_favor": [
+     3e-05,
+     0.00014,
+     3e-05
+    ]
+   },
+   {
+    "fila": "V-RECURSOS",
+    "ganadora": 1.53529,
+    "otra": 1.5352,
+    "a_favor": [
+     0.0,
+     9e-05,
+     0.0
+    ]
+   }
+  ],
+  "contra_quedarse": [
+   {
+    "fila": "G-S-DANO-PAREJA",
+    "ganadora": 0.15298,
+    "otra": 0.0,
+    "a_favor": [
+     0.02295,
+     0.03825,
+     0.09179
+    ]
+   },
+   {
+    "fila": "S-DANO-PAREJA",
+    "ganadora": 0.15298,
+    "otra": 0.30597,
+    "a_favor": [
+     0.02295,
+     0.03825,
+     0.09179
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.11474,
+    "otra": 0.22948,
+    "a_favor": [
+     0.09179,
+     0.01147,
+     0.01147
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.11474,
+    "otra": 0.0,
+    "a_favor": [
+     0.09179,
+     0.01147,
+     0.01147
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.10928,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.10928
+    ]
+   },
+   {
+    "fila": "G-S-DUELO-CUERPO",
+    "ganadora": 0.07088,
+    "otra": 0.0,
+    "a_favor": [
+     0.07088,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "S-DUELO-CUERPO",
+    "ganadora": 0.08356,
+    "otra": 0.15444,
+    "a_favor": [
+     0.07088,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "S-DUELO-VINCULO",
+    "ganadora": 0.01925,
+    "otra": 0.03557,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.01633
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.077683,
+    "nF": 0.390854,
+    "pR": 1.882074,
+    "nR": 0.287594,
+    "pS": 0.922864,
+    "nS": 0.180005
+   },
+   "segunda": {
+    "pF": 0.981996,
+    "nF": 0.485877,
+    "pR": 1.870162,
+    "nR": 0.299611,
+    "pS": 0.91104,
+    "nS": 0.191909
+   }
+  }
+ },
+ {
+  "partida": "RG69rvozP_bestias_crian+sabores_s30208_d40",
+  "turno": 6139,
+  "criatura": "D2",
+  "fase": "tarde",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 39094,
+    "lineas_taller": 39094,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 6140,
+    "lineas_taller": 6140,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    25,
+    27
+   ],
+   "lleva": [
+    "comida",
+    "comida",
+    "comida",
+    "comida",
+    "comida",
+    "comida",
+    "comida",
+    "comida",
+    "comida"
+   ],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   25,
+   27
+  ],
+  "pos": [
+   21,
+   28
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.0,
+  "motivo": 0.800604,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     23,
+     46
+    ],
+    "pos": [
+     22,
+     28
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     8,
+     23
+    ],
+    "pos": [
+     22,
+     28
+    ],
+    "nu": 0.0
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_matorral",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_vecina",
+    "d": 1.86169927,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 19,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_matorral",
+  "quedarse_d": 1.925836108,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "V-RADAR-RECURSOS",
+    "ganadora": 0.3302,
+    "otra": 0.034,
+    "a_favor": [
+     0.0,
+     0.2962,
+     0.0
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.09663,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.09663
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.22511,
+    "otra": 0.22154,
+    "a_favor": [
+     -0.00285,
+     -0.00036,
+     -0.00036
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01639,
+    "otra": 0.01996,
+    "a_favor": [
+     -0.00285,
+     -0.00036,
+     -0.00036
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.68031,
+    "otra": 0.68142,
+    "a_favor": [
+     -0.00111,
+     -0.0,
+     -0.0
+    ]
+   },
+   {
+    "fila": "V-RADAR-CUERPO",
+    "ganadora": 0.0023,
+    "otra": 0.0015,
+    "a_favor": [
+     0.0008,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.28594,
+    "otra": 0.28544,
+    "a_favor": [
+     -0.0004,
+     -5e-05,
+     -5e-05
+    ]
+   },
+   {
+    "fila": "R-CARENCIA",
+    "ganadora": 0.35127,
+    "otra": 0.35116,
+    "a_favor": [
+     -2e-05,
+     -8e-05,
+     -2e-05
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.724259,
+    "nF": 0.493593,
+    "pR": 1.795975,
+    "nR": 0.412946,
+    "pS": 0.6835,
+    "nS": 0.202442
+   },
+   "segunda": {
+    "pF": 0.724259,
+    "nF": 0.493593,
+    "pR": 1.795975,
+    "nR": 0.412946,
+    "pS": 0.6835,
+    "nS": 0.202442
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30202_d40",
+  "turno": 15275,
+  "criatura": "B2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 91358,
+    "lineas_taller": 91358,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 15276,
+    "lineas_taller": 15276,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    25,
+    16
+   ],
+   "lleva": [
+    "comida"
+   ],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   25,
+   16
+  ],
+  "pos": [
+   27,
+   20
+  ],
+  "amenaza": [
+   1.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 1.0
+   }
+  ],
+  "N": 0.247934,
+  "motivo": 1.0,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     26,
+     2
+    ],
+    "pos": [
+     26,
+     18
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     40,
+     19
+    ],
+    "pos": [
+     40,
+     19
+    ],
+    "nu": 0.24793388429752067
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_botin",
+    "d": 1.508693459,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 1.508693459,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 1.746826664,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 1.796837048,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 1.917958006,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 2.117427196,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 17,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_botin",
+  "quedarse_d": 1.746826664,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.35796,
+    "otra": 0.0,
+    "a_favor": [
+     -0.28636,
+     -0.0358,
+     -0.0358
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.0,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.77503,
+    "otra": 1.08574,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-REENCUENTRO",
+    "ganadora": 0.3,
+    "otra": 0.0,
+    "a_favor": [
+     -0.24,
+     -0.03,
+     -0.03
+    ]
+   },
+   {
+    "fila": "F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.27273,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.0,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.03242,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.03242,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.17143,
+    "otra": 0.20385,
+    "a_favor": [
+     0.0,
+     0.03242,
+     0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.115296,
+    "nF": 2.264976,
+    "pR": 0.876204,
+    "nR": 1.452631,
+    "pS": 0.827475,
+    "nS": 0.610062
+   },
+   "segunda": {
+    "pF": 1.115296,
+    "nF": 2.264976,
+    "pR": 0.876204,
+    "nR": 1.452631,
+    "pS": 0.827475,
+    "nS": 0.610062
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30204_d40",
+  "turno": 15,
+  "criatura": "A2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 34880,
+    "lineas_taller": 34880,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 5619,
+    "lineas_taller": 5619,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_bosque",
+  "elegida_en_el_taller": "mirar_bosque",
+  "bestia_que_ve": {
+   "pos": [
+    17,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   17,
+   24
+  ],
+  "pos": [
+   20,
+   22
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.231405,
+  "motivo": 0.421432,
+  "peso_de_todas": 0.019504,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     6,
+     23
+    ],
+    "pos": [
+     17,
+     23
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     14,
+     23
+    ],
+    "pos": [
+     17,
+     23
+    ],
+    "nu": 0.23140495867768596
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bosque",
+    "d": -1.113565047,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_bosque",
+    "d": -1.113565047,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": -1.113565047,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": -0.735521909,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "dejar",
+    "d": -0.728611061,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": -0.631801182,
+    "R-SABER-PESO": 0.019504,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 11,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bosque",
+  "quedarse_d": -0.735521909,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.375,
+    "otra": 0.0,
+    "a_favor": [
+     -0.3,
+     -0.0375,
+     -0.0375
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.0,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.62143,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.27273,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.0,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.0,
+    "otra": 0.085,
+    "a_favor": [
+     -0.0,
+     -0.0,
+     -0.085
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.0555,
+    "otra": 0.0375,
+    "a_favor": [
+     -0.0144,
+     -0.0018,
+     -0.0018
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.06,
+    "otra": 0.042,
+    "a_favor": [
+     -0.0144,
+     -0.0018,
+     -0.0018
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.208237,
+    "nF": 0.949184,
+    "pR": 1.540617,
+    "nR": 0.640333,
+    "pS": 0.353636,
+    "nS": 0.399409
+   },
+   "segunda": {
+    "pF": 1.208237,
+    "nF": 0.949184,
+    "pR": 1.540617,
+    "nR": 0.640333,
+    "pS": 0.353636,
+    "nS": 0.399409
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30204_d40",
+  "turno": 5618,
+  "criatura": "D1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 34880,
+    "lineas_taller": 34880,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 5619,
+    "lineas_taller": 5619,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    18,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   18,
+   24
+  ],
+  "pos": [
+   21,
+   20
+  ],
+  "amenaza": [
+   0.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.429752,
+  "motivo": 1.0,
+  "peso_de_todas": 0.08595,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     19,
+     5
+    ],
+    "pos": [
+     21,
+     23
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     31,
+     23
+    ],
+    "pos": [
+     31,
+     23
+    ],
+    "nu": 0.4297520661157025
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_matorral",
+    "d": 1.468136195,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 1.468136195,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 1.468136195,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 1.468136195,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 1.468136195,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 1.683867211,
+    "R-SABER-PESO": 0.08595,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 19,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_matorral",
+  "quedarse_d": 1.683867211,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.0,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.62143,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "V-RADAR-RECURSOS",
+    "ganadora": 0.237,
+    "otra": 0.5289,
+    "a_favor": [
+     -0.0,
+     -0.2919,
+     -0.0
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.11648,
+    "otra": 0.0,
+    "a_favor": [
+     -0.09318,
+     -0.01165,
+     -0.01165
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.01633,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.01633,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.01633,
+    "otra": 0.03267,
+    "a_favor": [
+     0.0,
+     0.01633,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.45938,
+    "otra": 0.44772,
+    "a_favor": [
+     -0.00933,
+     -0.00117,
+     -0.00117
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01261,
+    "otra": 0.02427,
+    "a_favor": [
+     -0.00933,
+     -0.00117,
+     -0.00117
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.824692,
+    "nF": 1.5793,
+    "pR": 0.25498,
+    "nR": 1.195804,
+    "pS": 0.801456,
+    "nS": 0.574161
+   },
+   "segunda": {
+    "pF": 0.824692,
+    "nF": 1.5793,
+    "pR": 0.25498,
+    "nR": 1.195804,
+    "pS": 0.801456,
+    "nS": 0.574161
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30205_d40",
+  "turno": 15374,
+  "criatura": "D2",
+  "fase": "tarde",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 89357,
+    "lineas_taller": 89357,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 15375,
+    "lineas_taller": 15375,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    5,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia2"
+  },
+  "bestia_donde_la_cree": [
+   5,
+   24
+  ],
+  "pos": [
+   1,
+   26
+  ],
+  "amenaza": [
+   1.0,
+   {
+    "bestia": 0.25,
+    "dano": 0.0,
+    "anillo": 1.0
+   }
+  ],
+  "N": 0.0,
+  "motivo": 0.869751,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     2,
+     16
+    ],
+    "pos": [
+     2,
+     25
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     35,
+     7
+    ],
+    "pos": [
+     26,
+     7
+    ],
+    "nu": 0.0
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "mirar_salvaje",
+    "d": -0.21047597,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_casa",
+    "d": 0.293613604,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 0.336251352,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 0.4364768,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_pareja",
+    "d": 0.480063915,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 0.537110203,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 18,
+  "margen_a_la_segunda": 0.50409,
+  "segunda": "ir_casa",
+  "quedarse_d": 0.336251352,
+  "contra_la_segunda": [
+   {
+    "fila": "V-VINCULO",
+    "ganadora": 0.62954,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.62954
+    ]
+   },
+   {
+    "fila": "S-COMPANIA",
+    "ganadora": 0.0,
+    "otra": 0.45714,
+    "a_favor": [
+     0.04571,
+     0.04571,
+     0.36571
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.34943,
+    "otra": 0.0,
+    "a_favor": [
+     -0.27955,
+     -0.03494,
+     -0.03494
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.31534,
+    "otra": 0.66477,
+    "a_favor": [
+     -0.27955,
+     -0.03494,
+     -0.03494
+    ]
+   },
+   {
+    "fila": "F-DANO",
+    "ganadora": 0.27076,
+    "otra": 0.00547,
+    "a_favor": [
+     -0.21223,
+     -0.02653,
+     -0.02653
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.3915,
+    "otra": 0.48183,
+    "a_favor": [
+     0.07227,
+     0.00903,
+     0.00903
+    ]
+   },
+   {
+    "fila": "G-S-DUELO-CUERPO",
+    "ganadora": 0.07151,
+    "otra": 0.0,
+    "a_favor": [
+     0.07151,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "S-DUELO-CUERPO",
+    "ganadora": 0.08297,
+    "otra": 0.15448,
+    "a_favor": [
+     0.07151,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.34943,
+    "otra": 0.66477,
+    "a_favor": [
+     0.25227,
+     0.03153,
+     0.03153
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.31534,
+    "otra": 0.0,
+    "a_favor": [
+     0.25227,
+     0.03153,
+     0.03153
+    ]
+   },
+   {
+    "fila": "F-DANO",
+    "ganadora": 0.27076,
+    "otra": 0.00321,
+    "a_favor": [
+     -0.21404,
+     -0.02675,
+     -0.02675
+    ]
+   },
+   {
+    "fila": "G-S-DUELO-CUERPO",
+    "ganadora": 0.07151,
+    "otra": 0.0,
+    "a_favor": [
+     0.07151,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "S-DUELO-CUERPO",
+    "ganadora": 0.08297,
+    "otra": 0.15448,
+    "a_favor": [
+     0.07151,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "G-S-DUELO-VINCULO",
+    "ganadora": 0.02901,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.02901
+    ]
+   },
+   {
+    "fila": "S-DUELO-VINCULO",
+    "ganadora": 0.03366,
+    "otra": 0.06266,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.02901
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.3915,
+    "otra": 0.3845,
+    "a_favor": [
+     -0.0056,
+     -0.0007,
+     -0.0007
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.998757,
+    "nF": 1.263345,
+    "pR": 1.051004,
+    "nR": 0.88539,
+    "pS": 0.697296,
+    "nS": 0.387845
+   },
+   "segunda": {
+    "pF": 1.160783,
+    "nF": 0.970804,
+    "pR": 1.056253,
+    "nR": 0.880554,
+    "pS": 0.072183,
+    "nS": 0.731475
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30206_d40",
+  "turno": 1645,
+  "criatura": "D1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 38057,
+    "lineas_taller": 38057,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 6044,
+    "lineas_taller": 6044,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    21,
+    31
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   21,
+   31
+  ],
+  "pos": [
+   24,
+   27
+  ],
+  "amenaza": [
+   0.25,
+   {
+    "bestia": 0.25,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.413223,
+  "motivo": 1.0,
+  "peso_de_todas": 0.061983,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     23,
+     43
+    ],
+    "pos": [
+     23,
+     28
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     31,
+     26
+    ],
+    "pos": [
+     31,
+     26
+    ],
+    "nu": 0.4132231404958678
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_matorral",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_objeto",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "trabajar_planta",
+    "d": 0.83633247,
+    "R-SABER-PESO": 0.061983,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 20,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_matorral",
+  "quedarse_d": 1.135504115,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "V-RADAR-RECURSOS",
+    "ganadora": 0.0467,
+    "otra": 0.6287,
+    "a_favor": [
+     -0.0,
+     -0.582,
+     -0.0
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.0,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31072,
+    "otra": 0.62143,
+    "a_favor": [
+     0.31072,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.12129,
+    "otra": 0.23706,
+    "a_favor": [
+     0.09262,
+     0.01158,
+     0.01158
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.11577,
+    "otra": 0.0,
+    "a_favor": [
+     0.09262,
+     0.01158,
+     0.01158
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.58223,
+    "otra": 0.59936,
+    "a_favor": [
+     0.01371,
+     0.00171,
+     0.00171
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.61261,
+    "otra": 0.6082,
+    "a_favor": [
+     0.00441,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.00382,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.00382,
+     0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.137852,
+    "nF": 1.259009,
+    "pR": 0.108417,
+    "nR": 1.124383,
+    "pS": 0.83282,
+    "nS": 0.532028
+   },
+   "segunda": {
+    "pF": 1.137852,
+    "nF": 1.259009,
+    "pR": 0.108417,
+    "nR": 1.124383,
+    "pS": 0.83282,
+    "nS": 0.532028
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30206_d40",
+  "turno": 6043,
+  "criatura": "A2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 38057,
+    "lineas_taller": 38057,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 6044,
+    "lineas_taller": 6044,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    16,
+    24
+   ],
+   "lleva": [
+    "comida",
+    "comida",
+    "comida"
+   ],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   16,
+   24
+  ],
+  "pos": [
+   21,
+   22
+  ],
+  "amenaza": [
+   1.0,
+   {
+    "bestia": 0.0,
+    "dano": 1.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.280992,
+  "motivo": 1.0,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     5,
+     23
+    ],
+    "pos": [
+     19,
+     23
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     31,
+     26
+    ],
+    "pos": [
+     31,
+     26
+    ],
+    "nu": 0.2809917355371901
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bestia",
+    "d": 0.474870122,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 0.474870122,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 0.6328923,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "trabajar_planta",
+    "d": 0.731369709,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_pareja",
+    "d": 0.738052441,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 0.769784062,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 19,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bestia",
+  "quedarse_d": 0.769784062,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.36255,
+    "otra": 0.0,
+    "a_favor": [
+     -0.29004,
+     -0.03626,
+     -0.03626
+    ]
+   },
+   {
+    "fila": "G-S-DANO-PAREJA",
+    "ganadora": 0.32175,
+    "otra": 0.0,
+    "a_favor": [
+     0.04826,
+     0.08044,
+     0.19305
+    ]
+   },
+   {
+    "fila": "S-DANO-PAREJA",
+    "ganadora": 0.32175,
+    "otra": 0.64349,
+    "a_favor": [
+     0.04826,
+     0.08044,
+     0.19305
+    ]
+   },
+   {
+    "fila": "V-RADAR-VINCULO",
+    "ganadora": 0.14258,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.14258
+    ]
+   },
+   {
+    "fila": "F-DANO",
+    "ganadora": 0.51182,
+    "otra": 0.4,
+    "a_favor": [
+     -0.08946,
+     -0.01118,
+     -0.01118
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.15543,
+    "otra": 0.14386,
+    "a_favor": [
+     -0.00926,
+     -0.00116,
+     -0.00116
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.74209,
+    "otra": 0.74566,
+    "a_favor": [
+     -0.00357,
+     -0.0,
+     -0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.12962,
+    "otra": 0.12812,
+    "a_favor": [
+     -0.0012,
+     -0.00015,
+     -0.00015
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 0.908306,
+    "nF": 1.152804,
+    "pR": 0.152389,
+    "nR": 1.112379,
+    "pS": 1.21561,
+    "nS": 0.48599
+   },
+   "segunda": {
+    "pF": 0.908306,
+    "nF": 1.152804,
+    "pR": 0.152389,
+    "nR": 1.112379,
+    "pS": 1.21561,
+    "nS": 0.48599
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30207_d40",
+  "turno": 6435,
+  "criatura": "D1",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 50059,
+    "lineas_taller": 50059,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 8080,
+    "lineas_taller": 8080,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    16,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   16,
+   24
+  ],
+  "pos": [
+   20,
+   26
+  ],
+  "amenaza": [
+   0.25,
+   {
+    "bestia": 0.25,
+    "dano": 0.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.0,
+  "motivo": 1.0,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     19,
+     6
+    ],
+    "pos": [
+     19,
+     24
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     23,
+     16
+    ],
+    "pos": [
+     20,
+     23
+    ],
+    "nu": 0.0
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "mirar_salvaje",
+    "d": 0.388489936,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 0.461175646,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_matorral",
+    "d": 0.461175646,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_botin",
+    "d": 0.461175646,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_casa",
+    "d": 0.960667639,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_bestia",
+    "d": 0.982591298,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 17,
+  "margen_a_la_segunda": 0.072686,
+  "segunda": "ir_matorral",
+  "quedarse_d": 1.333035732,
+  "contra_la_segunda": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.07955,
+    "otra": 0.12033,
+    "a_favor": [
+     0.03262,
+     0.00408,
+     0.00408
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.15017,
+    "otra": 0.10939,
+    "a_favor": [
+     0.03262,
+     0.00408,
+     0.00408
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.07001,
+    "otra": 0.06651,
+    "a_favor": [
+     -0.0028,
+     -0.00035,
+     -0.00035
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01149,
+    "otra": 0.01499,
+    "a_favor": [
+     -0.0028,
+     -0.00035,
+     -0.00035
+    ]
+   },
+   {
+    "fila": "V-CUERPO",
+    "ganadora": 0.62733,
+    "otra": 0.62848,
+    "a_favor": [
+     -0.00115,
+     -0.0,
+     -0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.63487,
+    "otra": 0.63416,
+    "a_favor": [
+     -0.00057,
+     -7e-05,
+     -7e-05
+    ]
+   }
+  ],
+  "contra_quedarse": [
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.3136,
+    "otra": 0.0,
+    "a_favor": [
+     0.3136,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.3136,
+    "otra": 0.62719,
+    "a_favor": [
+     0.3136,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.07955,
+    "otra": 0.22971,
+    "a_favor": [
+     0.12013,
+     0.01502,
+     0.01502
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.15017,
+    "otra": 0.0,
+    "a_favor": [
+     0.12013,
+     0.01502,
+     0.01502
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.02052,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.02052,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.02052,
+    "otra": 0.04104,
+    "a_favor": [
+     0.0,
+     0.02052,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.07001,
+    "otra": 0.0595,
+    "a_favor": [
+     -0.00841,
+     -0.00105,
+     -0.00105
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01149,
+    "otra": 0.022,
+    "a_favor": [
+     -0.00841,
+     -0.00105,
+     -0.00105
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.344219,
+    "nF": 1.179221,
+    "pR": 0.19135,
+    "nR": 1.081933,
+    "pS": 0.853366,
+    "nS": 0.516271
+   },
+   "segunda": {
+    "pF": 1.31555,
+    "nF": 1.20847,
+    "pR": 0.187622,
+    "nR": 1.085589,
+    "pS": 0.849639,
+    "nS": 0.519927
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30207_d40",
+  "turno": 8079,
+  "criatura": "C2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 50059,
+    "lineas_taller": 50059,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 8080,
+    "lineas_taller": 8080,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    18,
+    24
+   ],
+   "lleva": [],
+   "id": "bestia2"
+  },
+  "bestia_donde_la_cree": [
+   18,
+   24
+  ],
+  "pos": [
+   20,
+   23
+  ],
+  "amenaza": [
+   1.0,
+   {
+    "bestia": 0.75,
+    "dano": 1.0,
+    "anillo": 0.0
+   }
+  ],
+  "N": 0.247934,
+  "motivo": 1.0,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     4,
+     23
+    ],
+    "pos": [
+     19,
+     23
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     19,
+     9
+    ],
+    "pos": [
+     19,
+     9
+    ],
+    "nu": 0.24793388429752067
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "ir_bestia",
+    "d": 0.557827565,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mirar_salvaje",
+    "d": 0.557827565,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "mover",
+    "d": 0.557827565,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 1.724160718,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "golpear",
+    "d": 1.773905452,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "golpear",
+    "d": 1.773905452,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 22,
+  "margen_a_la_segunda": 0.0,
+  "segunda": "ir_bestia",
+  "quedarse_d": 1.724160718,
+  "contra_la_segunda": [],
+  "contra_quedarse": [
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.27213,
+    "otra": 0.0,
+    "a_favor": [
+     0.27213,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.50365,
+    "otra": 0.77578,
+    "a_favor": [
+     0.27213,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "G-S-DANO-PAREJA",
+    "ganadora": 0.15879,
+    "otra": 0.0,
+    "a_favor": [
+     0.02382,
+     0.0397,
+     0.09527
+    ]
+   },
+   {
+    "fila": "S-DANO-PAREJA",
+    "ganadora": 0.44388,
+    "otra": 0.60267,
+    "a_favor": [
+     0.02382,
+     0.0397,
+     0.09527
+    ]
+   },
+   {
+    "fila": "F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.27273,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-F-HERMANO-AMENAZA",
+    "ganadora": 0.13636,
+    "otra": 0.0,
+    "a_favor": [
+     0.10909,
+     0.01364,
+     0.01364
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.01726,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.01726,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.01726,
+    "otra": 0.03451,
+    "a_favor": [
+     0.0,
+     0.01726,
+     0.0
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.115311,
+    "nF": 1.868845,
+    "pR": 1.009458,
+    "nR": 1.170462,
+    "pS": 0.92952,
+    "nS": 0.572811
+   },
+   "segunda": {
+    "pF": 1.115311,
+    "nF": 1.868845,
+    "pR": 1.009458,
+    "nR": 1.170462,
+    "pS": 0.92952,
+    "nS": 0.572811
+   }
+  }
+ },
+ {
+  "partida": "S69vozP_bestias_crian+sabores_s30209_d40",
+  "turno": 11263,
+  "criatura": "B2",
+  "fase": "mañana",
+  "igual_que_el_taller": {
+   "dec_C7.jsonl.gz": {
+    "lineas_rejugada": 65860,
+    "lineas_taller": 65860,
+    "iguales": true,
+    "primera_distinta": null
+   },
+   "balance.jsonl.gz": {
+    "lineas_rejugada": 11264,
+    "lineas_taller": 11264,
+    "iguales": true,
+    "primera_distinta": null
+   }
+  },
+  "elegida": "mirar_salvaje",
+  "elegida_en_el_taller": "mirar_salvaje",
+  "bestia_que_ve": {
+   "pos": [
+    30,
+    6
+   ],
+   "lleva": [
+    "comida"
+   ],
+   "id": "bestia"
+  },
+  "bestia_donde_la_cree": [
+   30,
+   6
+  ],
+  "pos": [
+   30,
+   11
+  ],
+  "amenaza": [
+   1.0,
+   {
+    "bestia": 0.0,
+    "dano": 0.0,
+    "anillo": 1.0
+   }
+  ],
+  "N": 0.272727,
+  "motivo": 1.0,
+  "peso_de_todas": 0.0,
+  "mirar": {
+   "salvaje": {
+    "q": [
+     29,
+     2
+    ],
+    "pos": [
+     29,
+     10
+    ],
+    "nu": 0.0
+   },
+   "bosque": {
+    "q": [
+     34,
+     28
+    ],
+    "pos": [
+     34,
+     28
+    ],
+    "nu": 0.2727272727272727
+   }
+  },
+  "opciones": [
+   {
+    "opcion": "mirar_salvaje",
+    "d": 0.471283596,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_objeto",
+    "d": 1.223959909,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_objeto",
+    "d": 1.6872553,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_casa",
+    "d": 1.724028257,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "quedarse",
+    "d": 1.947614769,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   },
+   {
+    "opcion": "ir_pareja",
+    "d": 1.973371009,
+    "R-SABER-PESO": 0.0,
+    "G-R-SABER-PESO": 0.0,
+    "G-SABER-PLACER": 0.0
+   }
+  ],
+  "n_opciones": 18,
+  "margen_a_la_segunda": 0.752676,
+  "segunda": "ir_objeto",
+  "quedarse_d": 1.947614769,
+  "contra_la_segunda": [
+   {
+    "fila": "V-RECURSOS",
+    "ganadora": 0.0,
+    "otra": 0.79482,
+    "a_favor": [
+     -0.0,
+     -0.79482,
+     -0.0
+    ]
+   },
+   {
+    "fila": "V-VINCULO",
+    "ganadora": 0.66212,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.0,
+     0.66212
+    ]
+   },
+   {
+    "fila": "S-COMPANIA",
+    "ganadora": 0.0,
+    "otra": 0.48,
+    "a_favor": [
+     0.048,
+     0.048,
+     0.384
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31517,
+    "otra": 0.0,
+    "a_favor": [
+     0.31517,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31517,
+    "otra": 0.63034,
+    "a_favor": [
+     0.31517,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "V-RADAR-RECURSOS",
+    "ganadora": 0.2953,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.2953,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-HAMBRE",
+    "ganadora": 0.26762,
+    "otra": 0.0,
+    "a_favor": [
+     -0.2141,
+     -0.02676,
+     -0.02676
+    ]
+   },
+   {
+    "fila": "R-CARENCIA",
+    "ganadora": 1.0,
+    "otra": 0.83512,
+    "a_favor": [
+     -0.02473,
+     -0.11541,
+     -0.02473
+    ]
+   }
+  ],
+  "contra_quedarse": [
+   {
+    "fila": "F-4-ALCANCE",
+    "ganadora": 0.36514,
+    "otra": 0.73028,
+    "a_favor": [
+     0.29211,
+     0.03651,
+     0.03651
+    ]
+   },
+   {
+    "fila": "G-F-4-ALCANCE",
+    "ganadora": 0.36514,
+    "otra": 0.0,
+    "a_favor": [
+     0.29211,
+     0.03651,
+     0.03651
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-CUERPO",
+    "ganadora": 0.31517,
+    "otra": 0.0,
+    "a_favor": [
+     0.31517,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-CUERPO",
+    "ganadora": 0.31517,
+    "otra": 0.63034,
+    "a_favor": [
+     0.31517,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "fila": "G-P-RADAR-RECURSOS",
+    "ganadora": 0.06644,
+    "otra": 0.0,
+    "a_favor": [
+     0.0,
+     0.06644,
+     0.0
+    ]
+   },
+   {
+    "fila": "P-RADAR-RECURSOS",
+    "ganadora": 0.06644,
+    "otra": 0.13289,
+    "a_favor": [
+     0.0,
+     0.06644,
+     0.0
+    ]
+   },
+   {
+    "fila": "F-CANSANCIO",
+    "ganadora": 0.10443,
+    "otra": 0.09744,
+    "a_favor": [
+     -0.00559,
+     -0.0007,
+     -0.0007
+    ]
+   },
+   {
+    "fila": "G-F-CANSANCIO",
+    "ganadora": 0.01457,
+    "otra": 0.02156,
+    "a_favor": [
+     -0.00559,
+     -0.0007,
+     -0.0007
+    ]
+   }
+  ],
+  "motor": {
+   "ganadora": {
+    "pF": 1.430554,
+    "nF": 1.237599,
+    "pR": 0.436916,
+    "nR": 1.276706,
+    "pS": 0.714673,
+    "nS": 0.539121
+   },
+   "segunda": {
+    "pF": 1.258032,
+    "nF": 1.403577,
+    "pR": 0.969048,
+    "nR": 1.254177,
+    "pS": 0.083546,
+    "nS": 0.876832
+   }
+  }
+ }
+]

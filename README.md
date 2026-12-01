@@ -33,6 +33,7 @@ The engine, the hive, the pack.
 6. **G-EMV: Emotion and Reason in an Agent. Helping Without Commanding.** Manel Enrico and Ari Sklar, 2026. DOI [10.5281/zenodo.23168539](https://doi.org/10.5281/zenodo.23168539). Folder: [`paper6`](paper6).
 7. **G-EMV: Emotion and Reason in an Agent. Learning by Living: A Creature, Its Sister and a Reason That Lies.** Manel Enrico and Ari Sklar, 2026. DOI [10.5281/zenodo.23674082](https://doi.org/10.5281/zenodo.23674082). Folder: [`paper7`](paper7).
 8. **G-EMV: Emotion and Reason in an Agent. A Body That Lives in the Present: A Creature, Its Sister and a Valley.** Manel Enrico, 2026. DOI [10.5281/zenodo.24579960](https://doi.org/10.5281/zenodo.24579960). Folder: [`paper8`](paper8).
+9. **G-EMV: Emotion and Reason in an Agent. Knowing Is Not Enough: A Curious Creature in Its Valley.** Manel Enrico, 2026. DOI [10.5281/zenodo.24715455](https://doi.org/10.5281/zenodo.24715455). Folder: [`paper9`](paper9).
 
 ---
 
